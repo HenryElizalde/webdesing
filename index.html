@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDesign</title>
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link rel="stylesheet" href="./css/estilos.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="css/form-popud.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.css">
+    <meta name="theme-color" content="#2091F9">
+    <meta name="title" content="Aprender HTML, CSS Y JAVASCRIPT">
+    <meta name="description" content="Clases de diseño web">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aprende HTML, CSS Y JAVASRIPT">
+    <meta property="og:description" content="curso de diseño y desarrollo web.">
+    <meta property="og:image" content="https://segundo.tercero-a.com/images/dibujo.webp">
+</head>
+
+<body onload="agregarTitulo()">
+
+    <header class="hero">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <a class="logo" href="">
+                    <h2 class="nav__title"><b class="title" id="miTitulo">WebDesign</b></h2>
+                </a>
+            </div>
+
+            <ul class="nav__link nav__link--menu">
+                <li class="nav__items">
+                    <a href="#servicios" class="nav__links"><i class="fa-solid fa-screwdriver-wrench"></i> Servicios</a>
+                </li>
+                <li class="nav__items">
+                    <a href="#cursos" class="nav__links"><i class="fa-solid fa-book"> </i> Cursos</a>
+                </li>
+                <li class="nav__items">
+                    <a href="#leng_html" class="nav__links"><i class="fa-solid fa-globe"></i></i> Lenguajes</a>
+                </li>
+                <li class="nav__items">
+                    <a href="#footer" class="nav__links"><i class="fa-solid fa-phone"></i> Contáctanos</a>
+                </li>
+
+
+                <img src="./images/close.svg" class="nav__close">
+            </ul>
+
+            <div class="nav__menu">
+                <img src="./images/menu.svg" class="nav__img">
+            </div>
+        </nav>
+
+        <section class="hero__container container">
+            <h1 class="hero__title" id="miTexto">CURSO DE HTML, CSS Y JAVASCRIPT</h1>
+            <p class="hero__paragraph">Elige aprender HTML y CSS y serás
+                capaz de crear cualquier diseño con estilos increibles y con JavaScript crea tus propias animaciones.
+            </p>
+            <!--   -->
+            <a href="#modal" class="btn" onclick="document.getElementById('modal').style.display='block'"><span>Comienza ahora</span></a>
+        </section>
+    </header>
+
+    <!-- modal -->
+    <div id="modal" class="overlay">
+        <div class="popup">
+            <h2>Soy un modal</h2>
+            <a class="close" href="#" onclick="document.getElementById('modal').style.display='none'">&times;</a>
+            <!-- contenido -->
+            <form class="" action="/action_page.php">
+                <div class="contenido-modal">
+                    <h1>Borra contenido</h1>
+                    <p>Todo esto es posible</p>
+                    <div class="clearfix">
+                        <button type="button" class="deletebtn"
+                            onclick="document.getElementById('modal').style.display='none'"><i
+                                class="fa-solid fa-ban"></i> Cancelar</button>
+                        <button type="button" class="aceptarbtn"
+                            onclick="document.getElementById('modal').style.display='none'"><i
+                                class="fa-solid fa-floppy-disk"></i> Guardar</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <!-- fin modal -->
+
+    <!-- PRINCIPAL -->
+    <main>
+        <!-- TARJETAS -->
+        <section id="servicios">
+            <div class="titulo">
+                <h2>Servicios que ofrecemos</h2>
+            </div>
+            <div class="container-card">
+                <!-- card 1 -->
+                <div class="card">
+                    <figure>
+                        <img src="img/html.webp" alt="">
+                    </figure>
+                    <div class="contenido-card">
+                        <h3>HTML</h3>
+                        <p>Se utiliza para especificar si el contenido es un párrafo, enlace,
+                            imagen, formulario u otros elementos disponibles.</p>
+                        <a href="https://developer.mozilla.org/es/docs/Learn/HTML" target="_blank">Leer mas</a>
+                    </div>
+                </div>
+                <!-- card 2 -->
+                <div class="card">
+                    <figure>
+                        <img src="img/css.jpg" alt="">
+                    </figure>
+                    <div class="contenido-card">
+                        <h3>CSS</h3>
+                        <p>El lenguaje CSS aporta con estilos de diseño al HTML y no podrás aprender CSS sin controlar
+                            HTML.</p>
+                        <a href="https://developer.mozilla.org/es/docs/Learn/CSS" target="_blank">Leer mas</a>
+                    </div>
+                </div>
+                <!-- card 3 -->
+                <div class="card">
+                    <figure>
+                        <img src="img/javascript.jpg" alt="">
+                    </figure>
+                    <div class="contenido-card">
+                        <h3>JavaScript</h3>
+                        <p>El objetivo es familiarizarte con lo que es JavaScript, lo que puede hacer y cómo encaja en
+                            un sitio web.</p>
+                        <a href="https://developer.mozilla.org/es/docs/Learn/JavaScript/First_steps/What_is_JavaScript"
+                            target="_blank">Leer mas</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Fin Tarjetas -->
+
+        <!-- Lenguajes -->
+        <section id="cursos" class="price container">
+            <h2 class="subtitle">Comienza a aprender</h2>
+            <div class="price__table">
+                <div class="price__element element_html">
+                    <img src="./images/code.svg" class="about__icon">
+                    <p class="price__name">Aprende</p>
+                    <h3 class="price__price">HTML</h3>
+                    <div class="price__items">
+                        <p class="price__features">Estiquetas</p>
+                        <p class="price__features">Estructura</p>
+                        <p class="price__features">Maquetación</p>
+                    </div>
+
+                    <a href="#" class="price__cta">Empieza ahora</a>
+                </div>
+
+
+                <div class="price__element element_css">
+                    <img src="./images/paint.svg" class="about__icon">
+                    <p class="price__name">Domina</p>
+                    <h3 class="price__price">CSS</h3>
+
+                    <div class="price__items">
+                        <p class="price__features">Sintaxis</p>
+                        <p class="price__features">Propiedades</p>
+                        <p class="price__features">Responsive</p>
+                    </div>
+
+                    <a href="#" class="price__cta">Empieza ahora</a>
+                </div>
+
+
+                <div class="price__element element_js">
+                    <img src="./images/shapes.svg" class="about__icon">
+                    <p class="price__name">Aprende</p>
+                    <h3 class="price__price">JavaScript</h3>
+
+                    <div class="price__items">
+                        <p class="price__features">Sintaxis</p>
+                        <p class="price__features">Programación</p>
+                        <p class="price__features">Animaciones</p>
+                    </div>
+
+                    <a href="#" class="price__cta">Empieza ahora</a>
+                </div>
+
+            </div>
+        </section>
+        <!-- HTML -->
+        <section id="leng_html" class="knowledge section1">
+            <div class="knowledge__container container">
+                <figure class="knowledge__picture">
+                    <img src="img/Laptop-Gaming.png" class="knowledge__img imagen">
+                </figure>
+
+                <div class="knowledege__texts">
+                    <h2 class="subtitle">¿Qué es HTML?</h2>
+                    <p class="knowledge__paragraph">El lenguaje de marcado de hipertexto (HTML) es un lenguaje
+                        informático que forma parte de la mayoría de las páginas web y aplicaciones en línea.</p>
+                    <p class="knowledge__paragraph">Un hipertexto es un texto que se utiliza para enlazar con otros
+                        textos, mientras que un lenguaje de marcado es una serie de marcas que indican a los servidores
+                        web la estructura y el estilo de un documento.</p>
+                    <a href="#" class="cta boton registro"><i class="fa-solid fa-file-export file"></i>
+                        Registrate</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CSS! -->
+        <section <section id="leng_css" class="knowledge section2">
+            <div class="knowledge__container container">
+                <div class="knowledege__texts">
+                    <h2 class="subtitle">¡Estilos CSS!</h2>
+                    <p class="knowledge__paragraph">Es un lenguaje para edición estilos en cascada. Abreviado en sus
+                        siglas en inglés, Cascading Style Sheets, que significa hojas de estilo en cascada.</p>
+                    <p class="knowledge__paragraph">Estas hojas de estilo se pueden aplicar a cualquier página Web, y
+                        nos permite optimizarla para mejorar su posicionamiento.</p>
+                    <a href="#" class="cta boton"><i class="fa-solid fa-file-export file"></i>
+                        Registrate</a>
+                </div>
+
+                <figure class="knowledge__picture">
+                    <img src="img/laptop-notebook.png" class="knowledge__img imagen">
+                </figure>
+            </div>
+        </section>
+
+        <!-- JAVASCRIPT -->
+        <section <section id="leng_js" class="section_aprender">
+            <div class="container about ">
+                <h2 class="subtitle">¿Qué es JavaScript?</h2>
+                <p class="about__paragraph">Es un lenguaje de programación o de secuencias de comandos que te permite
+                    implementar funciones complejas en páginas web</p>
+
+                <div class="about__main">
+                    <article class="about__icons">
+                        <img src="./images/shapes.svg" class="about__icon">
+                        <h3 class="about__title">CSS Layouts</h3>
+                        <p class="about__paragrah">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quae
+                            tempore
+                            porro eius facilis?</p>
+                    </article>
+
+                    <article class="about__icons">
+                        <img src="./images/paint.svg" class="about__icon">
+                        <h3 class="about__title">Animaciones</h3>
+                        <p class="about__paragrah">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quae
+                            tempore
+                            porro eius facilis?</p>
+                    </article>
+
+                    <article class="about__icons">
+                        <img src="./images/code.svg" class="about__icon">
+                        <h3 class="about__title">Sass</h3>
+                        <p class="about__paragrah">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quae
+                            tempore
+                            porro eius facilis?</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- testimonio -->
+        <section class="testimony">
+            <div class="testimony__container container">
+                <img src="./images/leftarrow.svg" class="testimony__arrow" id="before">
+
+                <section class="testimony__body testimony__body--show" data-id="1">
+                    <div class="testimony__texts">
+                        <h2 class="subtitle">Mi nombre es Jordan Alexander, <span class="testimony__course">estudiante
+                                de CSS.</span></h2>
+                        <p class="testimony__review">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut est
+                            esse, asperiores eaque totam nulla repudiandae quasi, deserunt culpa exercitationem
+                            blanditiis laborum veniam laboriosam saepe reiciendis dolorem. Cum, ratione voluptatum!</p>
+                    </div>
+
+                    <figure class="testimony__picture">
+                        <img src="./images/face.jpg" class="testimony__img">
+                    </figure>
+                </section>
+
+                <section class="testimony__body" data-id="2">
+                    <div class="testimony__texts">
+                        <h2 class="subtitle">Mi nombre es Alejandra Perez, <span class="testimony__course">estudiante de
+                                CSS.</span></h2>
+                        <p class="testimony__review">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut est
+                            esse, asperiores eaque laborum veniam laboriosam saepe reiciendis dolorem. Cum, ratione
+                            voluptatum!</p>
+                    </div>
+
+                    <figure class="testimony__picture">
+                        <img src="./images/face2.jpg" class="testimony__img">
+                    </figure>
+                </section>
+
+                <section class="testimony__body" data-id="3">
+                    <div class="testimony__texts">
+                        <h2 class="subtitle">Mi nombre es Karen Arteaga, <span class="testimony__course">estudiante de
+                                CSS.</span></h2>
+                        <p class="testimony__review">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut est
+                            esse, niam laboriosam saepe reiciendis dolorem. Cum, ratione voluptatum!</p>
+                    </div>
+
+                    <figure class="testimony__picture">
+                        <img src="./images/face3.jpg" class="testimony__img">
+                    </figure>
+                </section>
+
+                <section class="testimony__body" data-id="4">
+                    <div class="testimony__texts">
+                        <h2 class="subtitle">Mi nombre es Kevin Ramirez, <span class="testimony__course">estudiante de
+                                CSS.</span></h2>
+                        <p class="testimony__review">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ut est
+                            esse, niam laboriosam saepe reiciendis dolorem. Cum, ratione voluptatum!</p>
+                    </div>
+
+                    <figure class="testimony__picture">
+                        <img src="./images/face4.jpg" class="testimony__img">
+                    </figure>
+                </section>
+
+
+                <img src="./images/rightarrow.svg" class="testimony__arrow" id="next">
+            </div>
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <section class="questions container">
+            <h2 class="subtitle">Preguntas frecuentes</h2>
+            <p class="questions__paragraph">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea, porro
+                doloribus neque perspiciatis sapiente fuga.</p>
+
+            <section class="questions__container">
+                <article class="questions__padding">
+                    <div class="questions__answer">
+                        <h3 class="questions__title">¿Qué es CSS?
+                            <span class="questions__arrow">
+                                <img src="./images/arrow.svg" class="questions__img">
+                            </span>
+                        </h3>
+
+                        <p class="questions__show">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos
+                            facere, quidem eum id excepturi assumenda explicabo nam accusamus veritatis voluptates
+                            eveniet adipisci, dicta nihil nemo modi possimus officiis quam atque? Lorem ipsum, dolor sit
+                        </p>
+                    </div>
+                </article>
+
+                <article class="questions__padding">
+                    <div class="questions__answer">
+                        <h3 class="questions__title">¿Qué aprenderé en este curso?
+                            <span class="questions__arrow">
+                                <img src="./images/arrow.svg" class="questions__img">
+                            </span>
+                        </h3>
+
+                        <p class="questions__show">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos
+                            facere, quidem eum id excepturi assumenda explicabo nam accusamus veritatis voluptates
+                            eveniet adipisci, dicta nihil nemo modi possimus officiis quam atque? Lorem ipsum, dolor sit
+                        </p>
+                    </div>
+                </article>
+
+                <article class="questions__padding">
+                    <div class="questions__answer">
+                        <h3 class="questions__title">¿Qué es CSS GRID?
+                            <span class="questions__arrow">
+                                <img src="./images/arrow.svg" class="questions__img">
+                            </span>
+                        </h3>
+
+                        <p class="questions__show">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quos
+                            facere, quidem eum id excepturi assumenda explicabo nam accusamus veritatis voluptates
+                            eveniet adipisci, dicta nihil nemo modi possimus officiis quam atque? Lorem ipsum, dolor sit
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="questions__offer">
+                <h2 class="subtitle">¿Estas listo para aprender CSS?</h2>
+                <p class="questions__copy">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet ratione
+                    architecto magnam, officiis ex porro vero est voluptates quaerat quibusdam illo veniam reprehenderit
+                    eius atque tempora iure ab non autem.</p>
+                <a href="#" class="cta">Aprende ahora</a>
+            </section>
+        </section>
+        <!-- Fin de preguntas -->
+
+    </main>
+
+    <!-- Boton Registrate -->
+    <button id="open" class="open-button " onclick="openForm()"><i class="fa-solid fa-user"></i></button>
+    <div class="form-popup" id="myForm">
+        <form action="/action_page.php" class="form-container">
+            <h1>Login</h1>
+
+            <label for="email"><b>Email</b></label>
+            <input type="text" placeholder="Ingrese su Email" name="email" required>
+
+            <label for="psw"><b>Contraseña</b></label>
+            <input type="password" placeholder="Ingrese su contraseña" name="psw" required>
+
+            <button type="submit" class="boton">Enviar</button>
+            <button type="button" class="boton cancel" onclick="closeForm()">Cerrar</button>
+        </form>
+    </div>
+
+    <!-- PIE DE PAGUINA -->
+    <footer <section id="footer" class="footer">
+        <section class="footer__container container">
+            <nav class="nav nav--footer">
+                <h2 class="footer__title">Cursos</h2>
+
+                <ul class="nav__link nav__link--footer">
+                    <li class="nav__items">
+                        <a href="#" class="nav__links">Inicio</a>
+                    </li>
+                    <li class="nav__items">
+                        <a href="#" class="nav__links">Acerca de</a>
+                    </li>
+                    <li class="nav__items">
+                        <a href="#" class="nav__links">Contacto</a>
+                    </li>
+                    <li class="nav__items">
+                        <a href="#" class="nav__links">Blog</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <form class="footer__form" action="" method="POST">
+                <h2 class="footer__newsletter">Suscribete:</h2>
+                <div class="footer__inputs">
+                    <input type="email" placeholder="Email:" class="footer__input" name="_replyto">
+                    <input type="submit" value="Registrate" class="footer__submit">
+                </div>
+            </form>
+        </section>
+
+        <section class="footer__copy container">
+            <div class="footer__social">
+                <a href="https://www.facebook.com/UEFMJUANXXIII/" target="_blank" class="footer__icons"><img
+                        src="./images/facebook.svg" class="footer__img"></a>
+                <a href="https://www.youtube.com/channel/UCPksBLlkzQf4ZDvxNsZvR_w" target="_blank"
+                    class="footer__icons"><img src="./images/youtube.svg" class="footer__img"></a>
+            </div>
+
+            <h3 class="footer__copyright">Derechos reservados &copy; Henry Elizalde</h3>
+        </section>
+    </footer>
+
+    <script src="./js/menu.js"></script>
+
+    <script>
+        function agregarTitulo(){
+            document.getElementById("miTitulo").innerHTML = "WebDesing";
+        } 
+    </script>
+    <script>
+        const miTexto=document.getElementById("miTexto");
+         
+        setInterval(() => {
+            r=Math.floor(Math.random() * 255);
+            g=Math.floor(255);
+            b=Math.floor(Math.random() * 255);
+            miTexto.style.color="rgb("+r+","+g+","+b+")";
+        }, 1000);
+        </script>
+   
+</body>
+
+</html>
